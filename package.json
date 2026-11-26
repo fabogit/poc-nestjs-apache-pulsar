@@ -55,7 +55,7 @@
     }
   },
   "license": "UNLICENSED",
-  "name": "nestjs-pulsar",
+  "name": "poc-nestjs-apache-pulsar",
   "pnpm": {
     "onlyBuiltDependencies": [
       "@nestjs/core",
