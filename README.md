@@ -1,4 +1,4 @@
-# poc-nestjs-apache-pulsar
+# nestjs-apache-pulsar
 
 > A high-throughput, event-driven messaging integration and microservice architecture built with NestJS 11 and Apache Pulsar, implementing custom client lifecycle management, producer connection pooling, and continuous non-blocking consumer streams.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`nestjs-pulsar` demonstrates a native enterprise integration between the NestJS v11 application framework and **Apache Pulsar 4.0.0**, an advanced distributed pub/sub messaging and streaming platform. Rather than relying on generic third-party abstraction layers, the project constructs a dedicated NestJS dynamic provider and abstract template layer directly on top of the official C++ client Node.js binding (`pulsar-client` v1.12.0).
+`nestjs-apache-pulsar` demonstrates a native enterprise integration between the NestJS v11 application framework and **Apache Pulsar 4.0.0**, an advanced distributed pub/sub messaging and streaming platform. Rather than relying on generic third-party abstraction layers, the project constructs a dedicated NestJS dynamic provider and abstract template layer directly on top of the official C++ client Node.js binding (`pulsar-client` v1.12.0).
 
 * **Context:** Architectural proof-of-concept and technical reference implementation establishing production patterns for high-throughput messaging, segregated storage (Apache BookKeeper), metadata coordination (ZooKeeper), and asynchronous queue consumption in NestJS microservice ecosystems.
 * **Key Patterns:**
